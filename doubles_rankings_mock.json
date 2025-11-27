@@ -1,0 +1,87 @@
+{
+  "rankings": [
+    {
+      "type": "doubles",
+      "competitors": [
+        {
+          "rank": 1,
+          "movement": 0,
+          "points": 8200,
+          "competitions_played": 21,
+          "competitor": {
+            "id": "comp-player-ram",
+            "name": "Rajeev Ram",
+            "country": "United States",
+            "country_code": "USA",
+            "abbreviation": "R. Ram"
+          }
+        },
+        {
+          "rank": 2,
+          "movement": 1,
+          "points": 7950,
+          "competitions_played": 22,
+          "competitor": {
+            "id": "comp-player-salisbury",
+            "name": "Joe Salisbury",
+            "country": "United Kingdom",
+            "country_code": "GBR",
+            "abbreviation": "J. Salisbury"
+          }
+        },
+        {
+          "rank": 3,
+          "movement": -1,
+          "points": 7800,
+          "competitions_played": 20,
+          "competitor": {
+            "id": "comp-player-mektic",
+            "name": "Nikola Mektic",
+            "country": "Croatia",
+            "country_code": "CRO",
+            "abbreviation": "N. Mektic"
+          }
+        },
+        {
+          "rank": 4,
+          "movement": 0,
+          "points": 7700,
+          "competitions_played": 19,
+          "competitor": {
+            "id": "comp-player-pavic",
+            "name": "Mate Pavic",
+            "country": "Croatia",
+            "country_code": "CRO",
+            "abbreviation": "M. Pavic"
+          }
+        },
+        {
+          "rank": 5,
+          "movement": 2,
+          "points": 7600,
+          "competitions_played": 18,
+          "competitor": {
+            "id": "comp-player-klaasen",
+            "name": "Raven Klaasen",
+            "country": "South Africa",
+            "country_code": "RSA",
+            "abbreviation": "R. Klaasen"
+          }
+        },
+        {
+          "rank": 6,
+          "movement": 0,
+          "points": 7550,
+          "competitions_played": 17,
+          "competitor": {
+            "id": "comp-player-venus",
+            "name": "Michael Venus",
+            "country": "New Zealand",
+            "country_code": "NZL",
+            "abbreviation": "M. Venus"
+          }
+        }
+      ]
+    }
+  ]
+}

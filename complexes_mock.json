@@ -1,0 +1,40 @@
+{
+  "complexes": [
+    {
+      "id": "cplx-wiener-stadthalle",
+      "name": "Wiener Stadthalle",
+      "venues": [
+        {
+          "id": "ven-vienna-center",
+          "name": "Center Court Vienna",
+          "city_name": "Vienna",
+          "country_name": "Austria",
+          "country_code": "AUT",
+          "timezone": "Europe/Vienna"
+        },
+        {
+          "id": "ven-vienna-court1",
+          "name": "Court 1 Vienna",
+          "city_name": "Vienna",
+          "country_name": "Austria",
+          "country_code": "AUT",
+          "timezone": "Europe/Vienna"
+        }
+      ]
+    },
+    {
+      "id": "cplx-caja-magica",
+      "name": "Caja M\u00e1gica",
+      "venues": [
+        {
+          "id": "ven-madrid-center",
+          "name": "Madrid Center Court",
+          "city_name": "Madrid",
+          "country_name": "Spain",
+          "country_code": "ESP",
+          "timezone": "Europe/Madrid"
+        }
+      ]
+    }
+  ]
+}

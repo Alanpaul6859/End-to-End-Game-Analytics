@@ -1,0 +1,59 @@
+{
+  "competitions": [
+    {
+      "id": "comp-atp-vienna-2024",
+      "name": "ATP Vienna 2024",
+      "type": "singles",
+      "gender": "men",
+      "parent_id": null,
+      "category": {
+        "id": "cat-atp-tour",
+        "name": "ATP Tour"
+      }
+    },
+    {
+      "id": "comp-atp-vienna-doubles-2024",
+      "name": "ATP Vienna Doubles 2024",
+      "type": "doubles",
+      "gender": "men",
+      "parent_id": "comp-atp-vienna-2024",
+      "category": {
+        "id": "cat-atp-tour",
+        "name": "ATP Tour"
+      }
+    },
+    {
+      "id": "comp-wta-madrid-2024",
+      "name": "WTA Madrid 2024",
+      "type": "singles",
+      "gender": "women",
+      "parent_id": null,
+      "category": {
+        "id": "cat-wta-tour",
+        "name": "WTA Tour"
+      }
+    },
+    {
+      "id": "comp-itf-men-01",
+      "name": "ITF Men Futures 1",
+      "type": "singles",
+      "gender": "men",
+      "parent_id": null,
+      "category": {
+        "id": "cat-itf-men",
+        "name": "ITF Men"
+      }
+    },
+    {
+      "id": "comp-itf-men-doubles-01",
+      "name": "ITF Men Futures Doubles 1",
+      "type": "doubles",
+      "gender": "men",
+      "parent_id": "comp-itf-men-01",
+      "category": {
+        "id": "cat-itf-men",
+        "name": "ITF Men"
+      }
+    }
+  ]
+}
